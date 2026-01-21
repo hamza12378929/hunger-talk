@@ -6,7 +6,6 @@ import 'package:go_router/go_router.dart';
 import '../../providers/auth_provider.dart';
 import '../../../core/theme/app_colors.dart';
 import 'user_preferences_screen.dart';
-import 'server_config_screen.dart';
 
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
@@ -118,20 +117,6 @@ class SettingsScreen extends StatelessWidget {
               // TODO: Implémenter l'écran de notifications
               ScaffoldMessenger.of(context).showSnackBar(
                 const SnackBar(content: Text('Fonctionnalité à venir')),
-              );
-            },
-          ),
-          ListTile(
-            leading: const Icon(Icons.settings_ethernet),
-            title: const Text('Configuration du serveur'),
-            subtitle: const Text('Modifier l\'adresse IP du serveur'),
-            trailing: const Icon(Icons.chevron_right),
-            onTap: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const ServerConfigScreen(),
-                ),
               );
             },
           ),

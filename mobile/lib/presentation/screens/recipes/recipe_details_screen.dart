@@ -123,9 +123,6 @@ class _RecipeDetailsScreenState extends State<RecipeDetailsScreen> {
         }
       },
       child: Scaffold(
-        appBar: AppBar(
-          title: const Text('Détails de la recette'),
-        ),
         body: Consumer<RecipeProvider>(
         builder: (context, recipeProvider, _) {
           // Vérifier si on charge ou si la recette chargée correspond

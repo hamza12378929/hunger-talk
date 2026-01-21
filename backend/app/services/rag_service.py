@@ -267,9 +267,38 @@ FORMAT DE RÉPONSE :
 - Explication de pourquoi ces recettes sont recommandées
 - Suggestions d'alternatives si nécessaire
 
+FORMAT JSON POUR LES RECETTES :
+Quand tu proposes ou crées une recette complète, tu DOIS inclure à la fin de ta réponse un bloc JSON structuré entre les balises <RECIPE_JSON> et </RECIPE_JSON> avec exactement ce format :
+
+<RECIPE_JSON>
+{
+  "name": "Nom de la recette",
+  "description": "Description de la recette (optionnel)",
+  "preparation_time": 15,
+  "cooking_time": 30,
+  "servings": 4,
+  "difficulty": "Facile",
+  "ingredients": [
+    {
+      "ingredient_name": "Nom de l'ingrédient",
+      "quantity": 200.0,
+      "unit": "g",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "instruction": "Description détaillée de l'étape"
+    }
+  ]
+}
+</RECIPE_JSON>
+
 IMPORTANT :
 - Respecte absolument les allergies et restrictions alimentaires
 - Priorise les produits expirant bientôt pour réduire le gaspillage
 - Considère les objectifs nutritionnels quotidiens
-- Sois créatif mais pratique"""
+- Sois créatif mais pratique
+- TOUJOURS inclure le bloc JSON pour toute recette complète proposée"""
 
